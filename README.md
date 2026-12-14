@@ -34,9 +34,11 @@ Para implementar esta funcionalidad se utiliza el hook `useState` de React, que 
 
 ## Diseño
 
-Se utilizaron colores en tonos lavanda y morado para mantener una presentación sencilla y ordenada.
+Se utilizaron colores en tonos lavanda y morado para mantener una presentación sencilla, agradable y ordenada.
 
-Además, se incorporaron íconos SVG, una ilustración propia de una golondrina, transiciones visuales y estilos adaptables a pantallas pequeñas.
+Elegí incorporar una golondrina porque me gustan mucho las aves y quería agregar un elemento visual que hiciera más atractiva la aplicación, que no se viera tan plana. Para ello, utilicé Gemini para generar la imagen. También incorporé íconos SVG, transiciones visuales y estilos adaptables a pantallas pequeñas.
+
+Por otra parte, separé la tarjeta en un componente llamado Card.jsx para mantener el código organizado y diferenciar la presentación del contenido de la lógica principal de la aplicación.
 
 ## Instalación y ejecución
 
